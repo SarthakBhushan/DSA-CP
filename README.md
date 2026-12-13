@@ -11,6 +11,7 @@ Record of questions of DSA/CP
 | [0035-search-insert-position](https://github.com/SarthakBhushan/DSA-CP/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/SarthakBhushan/DSA-CP/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SarthakBhushan/DSA-CP/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/SarthakBhushan/DSA-CP/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SarthakBhushan/DSA-CP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SarthakBhushan/DSA-CP/tree/master/0162-find-peak-element) |
 | [0238-product-of-array-except-self](https://github.com/SarthakBhushan/DSA-CP/tree/master/0238-product-of-array-except-self) |
@@ -177,6 +178,7 @@ Record of questions of DSA/CP
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SarthakBhushan/DSA-CP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/SarthakBhushan/DSA-CP/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/SarthakBhushan/DSA-CP/tree/master/0128-longest-consecutive-sequence) |
 | [0904-fruit-into-baskets](https://github.com/SarthakBhushan/DSA-CP/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/SarthakBhushan/DSA-CP/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SarthakBhushan/DSA-CP/tree/master/1248-count-number-of-nice-subarrays) |
@@ -279,6 +281,7 @@ Record of questions of DSA/CP
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/SarthakBhushan/DSA-CP/tree/master/0128-longest-consecutive-sequence) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SarthakBhushan/DSA-CP/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Matrix
 |  |
