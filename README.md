@@ -12,6 +12,7 @@ Record of questions of DSA/CP
 | [0074-search-a-2d-matrix](https://github.com/SarthakBhushan/DSA-CP/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SarthakBhushan/DSA-CP/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/SarthakBhushan/DSA-CP/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/SarthakBhushan/DSA-CP/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SarthakBhushan/DSA-CP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SarthakBhushan/DSA-CP/tree/master/0162-find-peak-element) |
 | [0238-product-of-array-except-self](https://github.com/SarthakBhushan/DSA-CP/tree/master/0238-product-of-array-except-self) |
@@ -65,6 +66,7 @@ Record of questions of DSA/CP
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SarthakBhushan/DSA-CP/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/SarthakBhushan/DSA-CP/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/SarthakBhushan/DSA-CP/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SarthakBhushan/DSA-CP/tree/master/0877-stone-game) |
 | [0968-binary-tree-cameras](https://github.com/SarthakBhushan/DSA-CP/tree/master/0968-binary-tree-cameras) |
