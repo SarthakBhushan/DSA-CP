@@ -269,6 +269,7 @@ Record of questions of DSA/CP
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/SarthakBhushan/DSA-CP/tree/master/0191-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/SarthakBhushan/DSA-CP/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/SarthakBhushan/DSA-CP/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SarthakBhushan/DSA-CP/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -295,4 +296,8 @@ Record of questions of DSA/CP
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/SarthakBhushan/DSA-CP/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/SarthakBhushan/DSA-CP/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
