@@ -76,6 +76,7 @@ Record of questions of DSA/CP
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/SarthakBhushan/DSA-CP/tree/master/0206-reverse-linked-list) |
 | [0486-predict-the-winner](https://github.com/SarthakBhushan/DSA-CP/tree/master/0486-predict-the-winner) |
 ## Game Theory
 |  |
@@ -300,4 +301,8 @@ Record of questions of DSA/CP
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/SarthakBhushan/DSA-CP/tree/master/0191-number-of-1-bits) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/SarthakBhushan/DSA-CP/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
