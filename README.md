@@ -51,6 +51,7 @@ Record of questions of DSA/CP
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/SarthakBhushan/DSA-CP/tree/master/0007-reverse-integer) |
 | [0486-predict-the-winner](https://github.com/SarthakBhushan/DSA-CP/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SarthakBhushan/DSA-CP/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/SarthakBhushan/DSA-CP/tree/master/1140-stone-game-ii) |
